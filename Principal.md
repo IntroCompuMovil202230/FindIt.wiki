@@ -1,5 +1,4 @@
-
-# Principal
+# FindIt Wiki !
 ## Información
 - Nombre del grupo: NTN
 - Nombre del proyecto: FindIt
