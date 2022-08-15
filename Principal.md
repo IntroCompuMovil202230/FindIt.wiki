@@ -6,7 +6,7 @@
 
 
 ## Integrantes
-**INFO ACÁ**
+- Zayver: [[Santiago Z|Zayver]]
 
 ## Entregables
 ### Diagrama de Casos de uso
