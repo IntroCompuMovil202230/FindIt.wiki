@@ -7,7 +7,7 @@
 - Zayver: [[Santiago Z|Zayver]]
 
 
-- Richard: [[Richard]]
+- richfon: [[Richard|richfon]]
 
 ## Entregables
 ### Diagrama de Casos de uso
