@@ -6,6 +6,9 @@
 ## Integrantes
 - Zayver: [[Santiago Z|Zayver]]
 
+
+- Richard: [[Richard]]
+
 ## Entregables
 ### Diagrama de Casos de uso
 **DIAGRAMA DE CU**
