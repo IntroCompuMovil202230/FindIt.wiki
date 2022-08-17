@@ -28,7 +28,10 @@
 
 ## Mockups 
 **MOCKUPS**
+
 https://www.figma.com/proto/EEVR8sKhHsqOJDL9aN0FVY/Mockup-Find-It?node-id=6%3A1894&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=6%3A1894&show-proto-sidebar=1
+
+https://www.figma.com/file/LAY5L9RrAT3QR7HvZ9w6lO/Mobile-Apps-%E2%80%93-Prototyping-Kit-(Community)?node-id=267%3A5392
 ![imagen](https://user-images.githubusercontent.com/87096457/185029557-8c191182-326b-4d4b-87f6-8e8e13f411a4.png)
 
 ![imagen](https://user-images.githubusercontent.com/87096457/185029615-0b7751f8-5cd7-4932-84e5-6a2631e86dee.png)
