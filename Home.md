@@ -1,1 +1,2 @@
-Welcome to the FindIt wiki!
+# Welcome to the FindIt wiki!
+Información del grupo: [[Información|Principal]]
