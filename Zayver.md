@@ -9,6 +9,6 @@ Programador en C++ avanzado, Java, Kotlin, Python y JavaScript. Con experiencia 
 de redes y sistemas de información
 
 <p align="center">
-  <img src="https://avatars.githubusercontent.com/u/65528192?v=4">
+  <img width="35%" height="35%" src="https://drive.google.com/uc?id=1iocN435JSx-D_CmoK83FKfNTsc-JO0Ee">
 </p>
 
