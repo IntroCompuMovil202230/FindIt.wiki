@@ -9,6 +9,8 @@
 
 - richfon: [[Richard|richfon]]
 
+- javierMRP: [[Javier R|javierMRP]]
+
 ## Entregables
 ### Diagrama de Casos de uso
 **DIAGRAMA DE CU**
