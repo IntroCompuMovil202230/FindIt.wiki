@@ -6,18 +6,17 @@
 ## Integrantes
 - Zayver: [[Santiago Z|Zayver]]
 
-
 - richfon: [[Richard|richfon]]
 
 - javierMRP: [[Javier R|javierMRP]]
 
 ## Entregables
-### Diagrama de Casos de uso
-**DIAGRAMA DE CU**
-
+### Diagrama de Historias de usuario
+![Diagrama de historias de usuario](/../main/assets/diagrams/FindIt%20User%20Story%20Mapping.png?raw=true)
 
 ### Diagrama de clases inicial del proyecto
-![Screenshot_20220814_223406](https://user-images.githubusercontent.com/65528192/184572775-f2cf227b-2d25-486b-a838-aa6aae5eb161.png)
+![Diagrama de clases](assets/diagrams/FindIt%20Class%20diagram.png)
+
 
 ## Mockups 
 **MOCKUPS**
