@@ -28,4 +28,16 @@
 
 ## Mockups 
 **MOCKUPS**
+https://www.figma.com/proto/EEVR8sKhHsqOJDL9aN0FVY/Mockup-Find-It?node-id=6%3A1894&scaling=min-zoom&page-id=0%3A1&starting-point-node-id=6%3A1894&show-proto-sidebar=1
+![imagen](https://user-images.githubusercontent.com/87096457/185029557-8c191182-326b-4d4b-87f6-8e8e13f411a4.png)
+
+![imagen](https://user-images.githubusercontent.com/87096457/185029615-0b7751f8-5cd7-4932-84e5-6a2631e86dee.png)
+
+![imagen](https://user-images.githubusercontent.com/87096457/185029697-498bb35c-de5a-40c5-8f98-a7aa16efcd95.png)
+
+![imagen](https://user-images.githubusercontent.com/87096457/185029735-940a4737-17fe-4003-b4e5-1ae4936d724e.png)
+
+![imagen](https://user-images.githubusercontent.com/87096457/185029789-c90a2085-9969-46de-93ee-d0a7a3f406d5.png)
+
+
 
