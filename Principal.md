@@ -13,7 +13,7 @@
 ## Entregables
 
 #### Propuesta
-Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios que tiene como objetivo ofrecer un juego casual con el mero propósito de entender pero que se puede extender su aplicación y uso a la apropiación y descubrimiento de lugares culturales, artísticos, de interés, etc.
+Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios que tiene como objetivo ofrecer una experiencia casual  que se puede extender su aplicación para descubrimiento de lugares culturales, artísticos, de interés, etc.
 
 ### Diagrama de Historias de usuario
 ![Diagrama de historias de usuario](https://github.com/IntroCompuMovil202230/FindIt/blob/main/assets/diagrams/FindIt%20User%20Story%20Mapping.png)
