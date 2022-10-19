@@ -38,7 +38,16 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![imagen](https://user-images.githubusercontent.com/87096457/196570015-b7986ba1-f77f-4f5c-b2e2-262dad546bed.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196569917-1dfb3cfe-0c83-4a19-8ead-597e13ef5a2f.png)
 
+### Jecpack Compose
+![imagen](https://user-images.githubusercontent.com/87096457/196617657-447f04f5-21f9-49f6-ada3-cee2665bf143.png)
+![imagen](https://user-images.githubusercontent.com/87096457/196617854-c28f7fda-e06d-4715-8243-6a173a860262.png)
 
+## Sensores
+![imagen](https://user-images.githubusercontent.com/87096457/196617936-09e6ecd5-2da7-4459-a3cd-a75a0ed63795.png)
+
+##Parse-Server 
+![imagen](https://user-images.githubusercontent.com/87096457/196618154-ae0783c1-7c2a-497e-aeaa-962674e9a932.png)
+![imagen](https://user-images.githubusercontent.com/87096457/196618078-13ce306a-99ae-4e2e-84f8-7783517f4a0a.png)
 
 
 ## Pantallas Desarrolladas
