@@ -30,7 +30,7 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![Diagrama de clases](https://github.com/IntroCompuMovil202230/FindIt/blob/main/assets/diagrams/FindIt%20Class%20diagram.png?raw=true)
 
 ## Diagrama clases actualizado
-![imagen](https://user-images.githubusercontent.com/58142219/196584607-2aff4cec-ede2-425c-8964-f357297ccc6f.png)
+[![imagen](file:///C:/Users/Mauricio/Downloads/Diagrama%20en%20blanco.svg)](file:///C:/Users/Mauricio/Downloads/Diagrama%20en%20blanco.svg)
 
 ### Diagrama de clases compose
 ![imagen](https://user-images.githubusercontent.com/87096457/196570077-056a6bab-1a1a-4ba9-a3f5-959b2f049771.png)
