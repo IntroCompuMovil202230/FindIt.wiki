@@ -1,5 +1,8 @@
 # FindIt Wiki !
+![1 jpg (1) (1)](https://user-images.githubusercontent.com/87096457/196604586-f5c34603-4a83-4aa6-ae90-50bf8ed40d16.svg)
+![2 jpg (1)](https://user-images.githubusercontent.com/87096457/196604589-507974ef-81e5-4b71-af80-98e543757683.svg)
 ## Información
+
 - Nombre del grupo: NTN
 - Nombre del proyecto: FindIt
 
