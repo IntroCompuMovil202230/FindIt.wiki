@@ -119,6 +119,9 @@ https://www.figma.com/file/EEVR8sKhHsqOJDL9aN0FVY/Mockup-Find-It?node-id=0%3A1
 
 
 
-
+## comentarios profe(19/10/2022)
+-multijugador
+-poner imagenes y colores para experiencia de usuario
+-
 
 
