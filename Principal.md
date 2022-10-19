@@ -32,6 +32,8 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ### Diagrama de clases inicial del proyecto actual
 ![imagen](https://user-images.githubusercontent.com/87096457/196569549-5987a370-957e-4c67-a294-76ce692146e7.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196569621-4702aa47-ff69-4b6c-8a2d-d3a92418856d.png)
+![imagen](https://user-images.githubusercontent.com/87096457/196569917-1dfb3cfe-0c83-4a19-8ead-597e13ef5a2f.png)
+
 
 
 
