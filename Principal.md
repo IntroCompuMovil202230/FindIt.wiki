@@ -47,6 +47,25 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ## Sensores
 ![imagen](https://user-images.githubusercontent.com/87096457/196617936-09e6ecd5-2da7-4459-a3cd-a75a0ed63795.png)
 
+**Magnetrometro**
+
+![image](https://user-images.githubusercontent.com/58142219/196619408-000d38f7-1cea-46c3-ba04-7c406dcdfdd1.png)
+
+![image](https://user-images.githubusercontent.com/58142219/196619368-98adb6c6-d07d-4fd1-abb3-2e98865b7e7c.png)
+
+![image](https://user-images.githubusercontent.com/58142219/196619672-a34c84a7-0b9e-4df6-98cb-4fef2e627b26.png)
+
+![image](https://user-images.githubusercontent.com/58142219/196619728-d4c09aec-6568-45e2-803e-95a37a22db79.png)
+
+**Luminosidad**
+
+![image](https://user-images.githubusercontent.com/58142219/196620148-d4a395b1-af91-4b69-a63e-2981eaf46494.png)
+![image](https://user-images.githubusercontent.com/58142219/196620198-bb5482ee-a4e9-4096-a03d-db76b0062ccf.png)
+
+![image](https://user-images.githubusercontent.com/58142219/196620279-6200f82d-eb8a-40c8-9604-afc5a3149ef9.png)
+![image](https://user-images.githubusercontent.com/58142219/196620313-738f9336-7c1f-4078-ad25-70b4f502f148.png)
+
+
 ##Parse-Server 
 ![imagen](https://user-images.githubusercontent.com/87096457/196618154-ae0783c1-7c2a-497e-aeaa-962674e9a932.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196618078-13ce306a-99ae-4e2e-84f8-7783517f4a0a.png)
