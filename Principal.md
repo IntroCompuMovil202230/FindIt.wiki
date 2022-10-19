@@ -17,6 +17,8 @@
 #### Propuesta
 Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios que tiene como objetivo ofrecer una experiencia casual  que se puede extender su aplicación para descubrimiento de lugares culturales, artísticos, de interés, etc.
 
+![2 jpg (1)](https://user-images.githubusercontent.com/87096457/196604589-507974ef-81e5-4b71-af80-98e543757683.svg)
+
 ### Diagrama de Historias de usuario
 ![Diagrama de historias de usuario](https://github.com/IntroCompuMovil202230/FindIt/blob/main/assets/diagrams/FindIt%20User%20Story%20Mapping.png)
 
