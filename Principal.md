@@ -19,10 +19,11 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 
 ![2 jpg (1)](https://user-images.githubusercontent.com/87096457/196604589-507974ef-81e5-4b71-af80-98e543757683.svg)
 
-### Diagrama de Historias de usuario
-![Diagrama de historias de usuario](https://github.com/IntroCompuMovil202230/FindIt/blob/main/assets/diagrams/FindIt%20User%20Story%20Mapping.png)
+### Historias de usuario
 ![imagen](https://user-images.githubusercontent.com/87096457/196606831-57a950c6-4e7b-45d0-b3d2-283971ef3d99.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196606896-c70c8bc0-f310-4e88-81f0-397c792c0a48.png)
+
+### Nuevas historias de usuario
 
 #### Historias de usuario
 - Como jugador, quiero realizar búsquedas nuevas para poder entretenerme
