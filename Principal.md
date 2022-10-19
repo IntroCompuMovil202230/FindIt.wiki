@@ -35,6 +35,19 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![imagen](https://user-images.githubusercontent.com/87096457/196570015-b7986ba1-f77f-4f5c-b2e2-262dad546bed.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196569917-1dfb3cfe-0c83-4a19-8ead-597e13ef5a2f.png)
 
+##Pantallas actuales
+**PANTALLAS**
+![image](https://user-images.githubusercontent.com/58142219/196574203-ab39fd75-caf3-4e3e-9a9d-6d625bc35f5f.png)
+![image](https://user-images.githubusercontent.com/58142219/196574302-9183a179-c26e-4664-8c20-776a6c616e90.png)
+![image](https://user-images.githubusercontent.com/58142219/196574879-87e2ba65-20b7-4417-a245-22ff2e2de96e.png)
+![image](https://user-images.githubusercontent.com/58142219/196574923-b3901592-426b-436e-a7d9-d38322696cb2.png)
+![image](https://user-images.githubusercontent.com/58142219/196574998-fdf11ac3-c18c-41ce-b9c0-7f3052062025.png)
+![image](https://user-images.githubusercontent.com/58142219/196575312-e9a844eb-32c7-49b4-b65c-e67d16628a61.png)
+![image](https://user-images.githubusercontent.com/58142219/196575473-42b48f5b-7907-48cc-b228-4f8f968a447c.png)
+![image](https://user-images.githubusercontent.com/58142219/196575571-689a5d88-3f8f-46a5-a24f-706179964818.png)
+![image](https://user-images.githubusercontent.com/58142219/196575643-3c3b3c51-351e-4f30-a969-c69b811d493a.png)
+![image](https://user-images.githubusercontent.com/58142219/196575699-eac9775a-e776-4a03-b2ef-2fd14a1f1f59.png)
+
 
 
 
@@ -54,6 +67,8 @@ https://www.figma.com/file/EEVR8sKhHsqOJDL9aN0FVY/Mockup-Find-It?node-id=0%3A1
 ![imagen](https://user-images.githubusercontent.com/87096457/185029735-940a4737-17fe-4003-b4e5-1ae4936d724e.png)
 
 ![imagen](https://user-images.githubusercontent.com/87096457/185029789-c90a2085-9969-46de-93ee-d0a7a3f406d5.png)
+
+
 
 
 
