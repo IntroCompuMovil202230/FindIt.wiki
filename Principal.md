@@ -24,6 +24,7 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![imagen](https://user-images.githubusercontent.com/87096457/196606896-c70c8bc0-f310-4e88-81f0-397c792c0a48.png)
 
 ### Nuevas historias de usuario
+![imagen](https://user-images.githubusercontent.com/87096457/196610474-480bb22b-9b5a-4b44-ad03-bfc66be36d2f.png)
 
 #### Historias de usuario
 - Como jugador, quiero realizar búsquedas nuevas para poder entretenerme
