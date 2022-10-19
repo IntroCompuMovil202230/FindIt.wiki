@@ -36,7 +36,7 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![imagen](https://user-images.githubusercontent.com/87096457/196569917-1dfb3cfe-0c83-4a19-8ead-597e13ef5a2f.png)
 
 
-##diagrama clases
+## diagrama clases
 ![imagen](https://user-images.githubusercontent.com/58142219/196584607-2aff4cec-ede2-425c-8964-f357297ccc6f.png)
 
 ## Pantallas actuales
