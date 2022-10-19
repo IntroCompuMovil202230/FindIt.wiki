@@ -19,15 +19,17 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 
 ![2 jpg (1)](https://user-images.githubusercontent.com/87096457/196604589-507974ef-81e5-4b71-af80-98e543757683.svg)
 
-### Historias de usuario
+### Historias de usuario iniciales
 ![imagen](https://user-images.githubusercontent.com/87096457/196606831-57a950c6-4e7b-45d0-b3d2-283971ef3d99.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196606896-c70c8bc0-f310-4e88-81f0-397c792c0a48.png)
 
-### Nuevas historias de usuario
-![imagen](https://user-images.githubusercontent.com/87096457/196610474-480bb22b-9b5a-4b44-ad03-bfc66be36d2f.png)
-
 ### Diagrama de clases inicial del proyecto
 ![Diagrama de clases](https://github.com/IntroCompuMovil202230/FindIt/blob/main/assets/diagrams/FindIt%20Class%20diagram.png?raw=true)
+
+## Actualizaciones
+
+### Nuevas historias de usuario
+![imagen](https://user-images.githubusercontent.com/87096457/196610474-480bb22b-9b5a-4b44-ad03-bfc66be36d2f.png)
 
 ## Diagrama clases actualizado
 ![Diagrama en blanco](https://user-images.githubusercontent.com/87096457/196604019-539e91a6-d1c7-4dd1-bb3f-a1eb58fc8e1c.svg)
