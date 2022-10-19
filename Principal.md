@@ -37,6 +37,8 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 
 ##Pantallas actuales
 **PANTALLAS**
+
+
 ![image](https://user-images.githubusercontent.com/58142219/196574203-ab39fd75-caf3-4e3e-9a9d-6d625bc35f5f.png)
 ![image](https://user-images.githubusercontent.com/58142219/196574302-9183a179-c26e-4664-8c20-776a6c616e90.png)
 ![image](https://user-images.githubusercontent.com/58142219/196574879-87e2ba65-20b7-4417-a245-22ff2e2de96e.png)
@@ -47,6 +49,9 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![image](https://user-images.githubusercontent.com/58142219/196575571-689a5d88-3f8f-46a5-a24f-706179964818.png)
 ![image](https://user-images.githubusercontent.com/58142219/196575643-3c3b3c51-351e-4f30-a969-c69b811d493a.png)
 ![image](https://user-images.githubusercontent.com/58142219/196575699-eac9775a-e776-4a03-b2ef-2fd14a1f1f59.png)
+![image](https://user-images.githubusercontent.com/58142219/196576797-76093384-3ef7-4049-b757-31336fda9630.png)
+![image](https://user-images.githubusercontent.com/58142219/196576849-12f1565d-6dee-4a9b-8d4c-f62dc3c209e9.png)
+![image](https://user-images.githubusercontent.com/58142219/196576884-b9ff40e1-35ac-4828-b88e-a35a8a302f52.png)
 
 
 
