@@ -62,10 +62,13 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![image](https://user-images.githubusercontent.com/58142219/196620148-d4a395b1-af91-4b69-a63e-2981eaf46494.png)
 ![image](https://user-images.githubusercontent.com/58142219/196620198-bb5482ee-a4e9-4096-a03d-db76b0062ccf.png)
 
+
 ![image](https://user-images.githubusercontent.com/58142219/196620279-6200f82d-eb8a-40c8-9604-afc5a3149ef9.png)
 ![image](https://user-images.githubusercontent.com/58142219/196620313-738f9336-7c1f-4078-ad25-70b4f502f148.png)
 
 **mapa**
+
+
 ![image](https://user-images.githubusercontent.com/58142219/196620559-a870ec25-9bd3-455b-bfd3-4beea8c484d8.png)
 ![image](https://user-images.githubusercontent.com/58142219/196620772-55e66425-462e-44ea-8d5d-171b5fe7e82f.png)
 ![image](https://user-images.githubusercontent.com/58142219/196620821-d80eeaca-9bbf-4c10-9730-144801c4e0a6.png)
