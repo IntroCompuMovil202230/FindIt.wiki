@@ -82,8 +82,13 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![image](https://user-images.githubusercontent.com/58142219/196620772-55e66425-462e-44ea-8d5d-171b5fe7e82f.png)
 ![image](https://user-images.githubusercontent.com/58142219/196620821-d80eeaca-9bbf-4c10-9730-144801c4e0a6.png)
 
+## Servicios externos
 
-## Parse-Server 
+### Fire-base FCM
+![image](https://user-images.githubusercontent.com/58142219/203474492-4f42d900-4e1d-4ded-8e4d-250c23082672.png)
+
+
+### Parse-Server 
 ![imagen](https://user-images.githubusercontent.com/87096457/196618154-ae0783c1-7c2a-497e-aeaa-962674e9a932.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/203474111-2ff10fd2-6860-490b-99b3-529d322fd69f.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/203474150-0d43b7bf-02df-4b52-83fa-080d8ca708d4.png)
