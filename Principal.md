@@ -34,6 +34,9 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ## Diagrama clases actualizado
 ![Diagrama en blanco](https://user-images.githubusercontent.com/87096457/196604019-539e91a6-d1c7-4dd1-bb3f-a1eb58fc8e1c.svg)
 
+## Diagrama clases final
+![image](https://user-images.githubusercontent.com/58142219/203473557-78c9d926-e405-4786-80a4-d576ed7d4ce5.png)
+
 ### Diagrama de clases compose
 ![imagen](https://user-images.githubusercontent.com/87096457/196570077-056a6bab-1a1a-4ba9-a3f5-959b2f049771.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196570052-956674df-5f45-4db2-8f2d-e28b3c76023b.png)
@@ -50,6 +53,8 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 
 ## Sensores
 ![imagen](https://user-images.githubusercontent.com/87096457/196617936-09e6ecd5-2da7-4459-a3cd-a75a0ed63795.png)
+
+![image](https://user-images.githubusercontent.com/58142219/203473484-2d235935-ab8d-4dc8-aea7-bf82dddf0fb8.png)
 
 **Magnetrometro**
 
