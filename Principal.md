@@ -44,6 +44,10 @@ Juego de búsqueda de lugares mediante pistas creadas por los mismos usuarios qu
 ![imagen](https://user-images.githubusercontent.com/87096457/196617657-447f04f5-21f9-49f6-ada3-cee2665bf143.png)
 ![imagen](https://user-images.githubusercontent.com/87096457/196617854-c28f7fda-e06d-4715-8243-6a173a860262.png)
 
+## Esquema de base de datos
+![imagen](https://user-images.githubusercontent.com/87096457/203473122-e95194ee-d4bd-4f4c-8eb4-fb054479ad3b.png)
+
+
 ## Sensores
 ![imagen](https://user-images.githubusercontent.com/87096457/196617936-09e6ecd5-2da7-4459-a3cd-a75a0ed63795.png)
 
